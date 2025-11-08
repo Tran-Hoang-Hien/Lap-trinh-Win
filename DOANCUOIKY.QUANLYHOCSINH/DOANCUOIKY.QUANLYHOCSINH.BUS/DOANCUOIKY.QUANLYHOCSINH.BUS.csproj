@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows</TargetFramework>
+
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<Nullable>disable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\DOANCUOIKY.QUANLYHOCSINH.DAO\DOANCUOIKY.QUANLYHOCSINH.DAO.csproj" />
+		<ProjectReference Include="..\DOANCUOIKY.QUANLYHOCSINH.DTO\DOANCUOIKY.QUANLYHOCSINH.DTO.csproj" />
+	</ItemGroup>
+
+</Project>
